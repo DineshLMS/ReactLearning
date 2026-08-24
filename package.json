@@ -1,0 +1,17 @@
+{
+  "name": "reactlearning",
+  "version": "1.0.0",
+  "description": "react learning from namaste react",
+  "keywords": [],
+  "license": "ISC",
+  "author": "Dinesh Kumar Rajamani",
+  "type": "commonjs",
+  "main": "App.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4",
+    "typescript": "^7.0.2"
+  }
+}
